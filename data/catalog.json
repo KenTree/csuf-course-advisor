@@ -1,0 +1,1335 @@
+{
+  "schema_version": "1.0",
+  "institution": "California State University, Fullerton",
+  "program": "Computer Science, B.S.",
+  "catalog_year": "2026-2027",
+  "concentration": "none",
+  "total_degree_units": 120,
+  "sources": {
+    "degree_requirements": {
+      "attachment": "CSDegreeRequirements.pdf",
+      "pages": [
+        2,
+        3,
+        4
+      ],
+      "url": "https://catalog.fullerton.edu/preview_program.php?catoid=101&poid=47269"
+    },
+    "course_pages": {
+      "attachment": "csuf_course_pages.txt"
+    },
+    "department_chart": {
+      "url": "https://www.fullerton.edu/ecs/cs/_resources/pdfs/BS-CS-prereq-core-26.pdf",
+      "use": "Minimum lab count. Course-pool membership follows the degree catalog."
+    },
+    "department_roadmap": {
+      "url": "https://www.fullerton.edu/ecs/cs/_resources/pdfs/BS-CS-roadmap-26.pdf",
+      "use": "Historical code changes for review."
+    }
+  },
+  "interpretation": {
+    "recommendable_requirement_ids": [
+      "lower_division_core",
+      "upper_division_core",
+      "required_math",
+      "math_science_electives",
+      "cs_electives"
+    ],
+    "unit_convention": "unit_options lists allowed catalog unit values; apply any program-specific unit rule before totaling.",
+    "eligibility_convention": "Source-derived compact text is not a normalized prerequisite expression. Null means no condition captured, including unavailable course pages. Review additional eligibility notes.",
+    "offering_convention": "Typical seasons describe historical patterns, not confirmed sections for a specific term.",
+    "lab_convention": "The course pages identify standalone and integrated labs. The degree audit can confirm how a student’s lab credit applies.",
+    "historical_code_convention": "Historical IDs are review hints. Confirm equivalence and applicable catalog rules before awarding credit."
+  },
+  "historical_course_ids_for_review": {
+    "CPSC 353": [
+      "CPSC 253"
+    ],
+    "MATH 270A": [
+      "MATH 170A"
+    ],
+    "MATH 270B": [
+      "MATH 170B"
+    ],
+    "CPSC 120": [
+      "CPSC 120A",
+      "CPSC 120L"
+    ],
+    "CPSC 121": [
+      "CPSC 121A",
+      "CPSC 121L"
+    ]
+  },
+  "requirements": {
+    "lower_division_core": {
+      "name": "Lower-Division CS Core",
+      "required_units": 18,
+      "kind": "course_set",
+      "all_of": [
+        "CPSC 120A",
+        "CPSC 120L",
+        "CPSC 121A",
+        "CPSC 121L",
+        "CPSC 131",
+        "CPSC 240",
+        "CPSC 253"
+      ],
+      "choose_one": [
+        "CPSC 223C",
+        "CPSC 223J",
+        "CPSC 223N",
+        "CPSC 223P",
+        "CPSC 223W"
+      ]
+    },
+    "upper_division_core": {
+      "name": "Upper-Division CS Core",
+      "required_units": 30,
+      "kind": "course_set",
+      "all_of": [
+        "CPSC 315",
+        "CPSC 323",
+        "CPSC 332",
+        "CPSC 335",
+        "CPSC 351",
+        "CPSC 362",
+        "CPSC 471",
+        "CPSC 481",
+        "CPSC 490",
+        "CPSC 491"
+      ]
+    },
+    "required_math": {
+      "name": "Mathematics Requirements",
+      "required_units": 18,
+      "kind": "course_set",
+      "all_of": [
+        "MATH 150A",
+        "MATH 150B",
+        "MATH 170A",
+        "MATH 170B",
+        "MATH 338"
+      ]
+    },
+    "math_science_electives": {
+      "name": "Science and Mathematics Electives",
+      "required_units": 12,
+      "kind": "unit_pool",
+      "eligible_courses": [
+        "BIOL 101",
+        "BIOL 101L",
+        "BIOL 151",
+        "BIOL 152",
+        "CHEM 120A",
+        "CHEM 120B",
+        "CHEM 123",
+        "CHEM 125",
+        "GEOL 101",
+        "GEOL 101L",
+        "GEOL 201",
+        "GEOL 201L",
+        "MATH 250A",
+        "MATH 250B",
+        "PHYS 225",
+        "PHYS 225L",
+        "PHYS 226",
+        "PHYS 226L",
+        "PHYS 227",
+        "PHYS 227L"
+      ],
+      "minimum_labs": 1,
+      "lab_rule_source": "department_chart"
+    },
+    "cs_electives": {
+      "name": "Computer Science Electives",
+      "required_units": 15,
+      "kind": "unit_pool",
+      "eligible_courses": [
+        "CPSC 254",
+        "CPSC 301",
+        "CPSC 349",
+        "CPSC 352",
+        "CPSC 375",
+        "CPSC 386",
+        "CPSC 411",
+        "CPSC 411A",
+        "CPSC 431",
+        "CPSC 439",
+        "CPSC 440",
+        "CPSC 449",
+        "CPSC 454",
+        "CPSC 455",
+        "CPSC 456",
+        "CPSC 458",
+        "CPSC 459",
+        "CPSC 462",
+        "CPSC 463",
+        "CPSC 464",
+        "CPSC 466",
+        "CPSC 474",
+        "CPSC 476",
+        "CPSC 479",
+        "CPSC 483",
+        "CPSC 484",
+        "CPSC 485",
+        "CPSC 486",
+        "CPSC 487",
+        "CPSC 488",
+        "CPSC 499",
+        "EGGN 495",
+        "MATH 335",
+        "MATH 340",
+        "MATH 370"
+      ],
+      "maximum_lower_division_units": 3
+    },
+    "general_education": {
+      "name": "General Education",
+      "required_units": 24,
+      "kind": "external_status"
+    },
+    "government_graduation_requirement": {
+      "name": "Graduation Requirement",
+      "required_units": 3,
+      "kind": "course_set",
+      "choose_one": [
+        "HONR 201B",
+        "POSC 100"
+      ]
+    }
+  },
+  "courses": {
+    "BIOL 101": {
+      "requirement_id": "math_science_electives",
+      "catalog_course_id": 615757,
+      "name": "Elements of Biology",
+      "unit_options": [
+        3
+      ],
+      "eligibility_text": null,
+      "typical_offering_text": "Fall/Spring/Summer/Winter",
+      "source": "course_pages",
+      "course_page_status": "available",
+      "description": "Underlying principles governing life forms, processes and interactions. Elements of biology and reasoning skills for understanding scientific issues on personal, societal and global levels. For non-science majors. No credit toward biological science major."
+    },
+    "BIOL 101L": {
+      "requirement_id": "math_science_electives",
+      "catalog_course_id": 615758,
+      "name": "Elements of Biology Laboratory",
+      "unit_options": [
+        1
+      ],
+      "eligibility_text": "Pre- or corequisite: BIOL 101 or BIOL 103.",
+      "typical_offering_text": "Fall/Spring/Summer/Winter",
+      "source": "course_pages",
+      "course_page_status": "available",
+      "science_lab_format": "standalone",
+      "additional_eligibility_notes": [
+        "Catalog description identifies the course as for non-science majors."
+      ],
+      "description": "Laboratory experiments demonstrating principles from the lecture course. Scientific inquiry, cells, physiology, genetics, biodiversity, evolution and ecology. Hybrid sections require online and in-person activities (3 hours laboratory or fieldwork; weekend field trips and online coursework may be required). For non-science majors."
+    },
+    "BIOL 151": {
+      "requirement_id": "math_science_electives",
+      "catalog_course_id": 618241,
+      "name": "Cellular and Molecular Biology",
+      "unit_options": [
+        4
+      ],
+      "eligibility_text": null,
+      "typical_offering_text": "Fall/Spring/Summer",
+      "source": "course_pages",
+      "course_page_status": "available",
+      "science_lab_format": "integrated",
+      "additional_eligibility_notes": [
+        "Catalog description indicates the course is for majors in the College of Natural Sciences and Mathematics. Confirm enrollment access for CS."
+      ],
+      "description": "Lecture and laboratory exploration of eukaryotic/prokaryotic cellular structure and function, biological molecules, classical/Mendelian genetics, regulation of gene expression and biotechnology, cell signaling, metabolic pathways, the process and regulation of cellular reproduction, evolution of multicellularity. (For majors in CNSM). (3 hours lecture, 3 hours laboratory)"
+    },
+    "BIOL 152": {
+      "requirement_id": "math_science_electives",
+      "catalog_course_id": 618242,
+      "name": "Evolution and Organismal Biology",
+      "unit_options": [
+        4
+      ],
+      "eligibility_text": null,
+      "typical_offering_text": "Fall/Spring",
+      "source": "course_pages",
+      "course_page_status": "available",
+      "science_lab_format": "integrated",
+      "additional_eligibility_notes": [
+        "Cannot be taken concurrently with BIOL 151."
+      ],
+      "description": "Introduction to evolution and organismal biology. Evolutionary processes that resulted in the biodiversity of life on Earth. Physiological processes and ecological challenges for organisms. (3 hours lecture, 3 hours laboratory/fieldwork; weekend field trips required). Cannot be taken concurrently with BIOL 151."
+    },
+    "CHEM 120A": {
+      "requirement_id": "math_science_electives",
+      "catalog_course_id": 615857,
+      "name": "General Chemistry",
+      "unit_options": [
+        5
+      ],
+      "eligibility_text": "Prerequisite: CHEM 115 with a “C” (2.0) or better; or corequisite - MATH 115B, MATH 116, MATH 125, MATH 130 or MATH 150A.",
+      "typical_offering_text": "Fall/Spring/Summer",
+      "source": "course_pages",
+      "course_page_status": "available",
+      "science_lab_format": "integrated",
+      "description": "For majors and minors in the physical and biological sciences. The principles of chemistry: stoichiometry, acids, bases, redox reactions, gas laws, solid and liquid states, changes of state, modern atomic concepts, periodicity and chemical bonding. Laboratory: elementary syntheses, spectroscopy and volumetric quantitative analysis. (3 hours lecture, 3 hours laboratory, 2 hours activity)"
+    },
+    "CHEM 120B": {
+      "requirement_id": "math_science_electives",
+      "catalog_course_id": 615858,
+      "name": "General Chemistry",
+      "unit_options": [
+        5
+      ],
+      "eligibility_text": "Prerequisite: CHEM 120A with a “C” (2.0) or better.",
+      "typical_offering_text": "Fall/Spring/Summer",
+      "source": "course_pages",
+      "course_page_status": "available",
+      "science_lab_format": "integrated",
+      "description": "For majors and minors in the physical and biological sciences, chemical thermodynamics, chemical equilibrium (gaseous, aqueous, acid-base, solubility and complexation), elementary electrochemistry and chemical kinetics. Laboratory: quantitative and qualitative analysis and elementary physical chemistry; some qualitative analysis. (3 hours lecture, 6 hours laboratory)."
+    },
+    "CHEM 123": {
+      "requirement_id": "math_science_electives",
+      "catalog_course_id": 618237,
+      "name": "Chemistry for Engineers",
+      "unit_options": [
+        3
+      ],
+      "eligibility_text": "Corequisite: MATH 125 or MATH 150A; or MATH 115, MATH 116: or MATH 115B, MATH 116.",
+      "typical_offering_text": "Fall/Spring/Summer",
+      "source": "course_pages",
+      "course_page_status": "available",
+      "description": "Fundamental concepts of chemistry for engineering students. Atomic structure, periodic table, stoichiometry, states of matter, chemical bonding, new materials, solutions, thermodynamics, reaction rates, equilibrium, electrochemistry, polymers and nuclear reactions."
+    },
+    "CHEM 125": {
+      "requirement_id": "math_science_electives",
+      "catalog_course_id": 615859,
+      "name": "General Chemistry B Lecture",
+      "unit_options": [
+        3
+      ],
+      "eligibility_text": "Prerequisite: CHEM 120A or CHEM 123; all with a “C” (2.0) or better.",
+      "typical_offering_text": "Fall/Spring/Summer",
+      "source": "course_pages",
+      "course_page_status": "available",
+      "description": "For students who do not need a second semester of general chemistry lab. Chemical thermodynamics, chemical equilibrium (gaseous, aqueous, acid-base, solubility and complexion), elementary electrochemistry and chemical kinetics. Not open to students with credit in CHEM 120B."
+    },
+    "CPSC 120A": {
+      "requirement_id": "lower_division_core",
+      "catalog_course_id": 619288,
+      "name": "Introduction to Programming Lecture",
+      "unit_options": [
+        2
+      ],
+      "eligibility_text": "Corequisite: CPSC 120L.",
+      "typical_offering_text": "Fall/Spring",
+      "source": "course_pages",
+      "course_page_status": "available",
+      "description": "Introduction computer science and computer programming, including designing programs; sequential execution; variables, assignment and arithmetic; control flow, Boolean logic, selection and loops; input/output; functions; debugging; practical applications; and development methodologies. (50-minute lecture)"
+    },
+    "CPSC 120L": {
+      "requirement_id": "lower_division_core",
+      "catalog_course_id": 619289,
+      "name": "Introduction to Programming Lab",
+      "unit_options": [
+        1
+      ],
+      "eligibility_text": "Corequisite: CPSC 120A.",
+      "typical_offering_text": "Fall/Spring",
+      "source": "course_pages",
+      "course_page_status": "available",
+      "description": "Introduction to computer science and computer programming, including designing programs; sequential execution; variables, assignment and arithmetic; control flow, Boolean logic, selection and loops; input/output; functions; debugging; practical applications; and development methodologies."
+    },
+    "CPSC 121A": {
+      "requirement_id": "lower_division_core",
+      "catalog_course_id": 619290,
+      "name": "Object Oriented Programming Lecture",
+      "unit_options": [
+        2
+      ],
+      "eligibility_text": "Prerequisite: CPSC 120; or CPSC 120A and CPSC 120L; or passing score on Computer Science Placement Exam. Corerquisite: CPSC 121L.",
+      "typical_offering_text": "Fall/Spring",
+      "source": "course_pages",
+      "course_page_status": "available",
+      "description": "The object-oriented programming paradigm, including classes, objects, member variables and functions; exceptions, inheritance, templates, encapsulation, decoupling and class design best practices. Advanced program design, including iterators, operator overloading, recursion and dynamic memory allocation (50-minute lecture)."
+    },
+    "CPSC 121L": {
+      "requirement_id": "lower_division_core",
+      "catalog_course_id": 619291,
+      "name": "Object-Oriented Programming Lab",
+      "unit_options": [
+        1
+      ],
+      "eligibility_text": "Prerequisite: CPSC 120; or CPSC 120A and CPSC 120L; or passing score on Computer Science Placement Exam. Corequisite: CPSC 121A.",
+      "typical_offering_text": "Fall/Spring",
+      "source": "course_pages",
+      "course_page_status": "available",
+      "description": "Apply object-oriented programming concepts, including classes, objects, member variables and functions; exceptions, inheritance, templates, encapsulation, decoupling and class design best practices. Advanced program design, including iterators, operator overloading, recursion and dynamic memory allocation."
+    },
+    "CPSC 131": {
+      "requirement_id": "lower_division_core",
+      "catalog_course_id": 616117,
+      "name": "Data Structures",
+      "unit_options": [
+        3
+      ],
+      "eligibility_text": "Prerequisite: CPSC 121A, CPSC 121L; or CPSC 121; or sufficient score on the Computer Science Placement Exam.",
+      "typical_offering_text": "Fall/Spring",
+      "source": "course_pages",
+      "course_page_status": "available",
+      "description": "Classical data structures: vector, linked list, stack, queue, binary search tree, and graph representations. Worst-case analysis, amortized analysis, and big-O notation. Object-oriented and recursive implementation of data structures. Self-resizing vectors and self-balancing trees. Empirical performance measurement."
+    },
+    "CPSC 223C": {
+      "requirement_id": "lower_division_core",
+      "catalog_course_id": 618323,
+      "name": "C Programming",
+      "unit_options": [
+        3
+      ],
+      "eligibility_text": "Prerequisite: CPSC 131.",
+      "typical_offering_text": "Fall/Spring",
+      "source": "course_pages",
+      "course_page_status": "available",
+      "description": "Systems programming in the C language, including its syntax and semantics; essential idioms; important parts of the C11 and POSIX C APIs; security issues; and notable extensions libraries."
+    },
+    "CPSC 223J": {
+      "requirement_id": "lower_division_core",
+      "catalog_course_id": 616118,
+      "name": "Java Programming",
+      "unit_options": [
+        3
+      ],
+      "eligibility_text": "Prerequisite: CPSC 131.",
+      "typical_offering_text": "Periodically",
+      "source": "course_pages",
+      "course_page_status": "available",
+      "description": "Characteristics of Java: portable, robust, secure, object-oriented, high performance; using the Java environment; server administration; types, expressions and control flow; classes, interfaces and packages; threads; exceptions; class libraries; Java for the Internet; tools, the Java Virtual machine. (2 hours lecture, 2 hours lab per week)"
+    },
+    "CPSC 223N": {
+      "requirement_id": "lower_division_core",
+      "catalog_course_id": 616119,
+      "name": "Visual C# Programming",
+      "unit_options": [
+        3
+      ],
+      "eligibility_text": "Prerequisite: CPSC 131.",
+      "typical_offering_text": "Periodically",
+      "source": "course_pages",
+      "course_page_status": "available",
+      "description": "Characteristics of C#, object-oriented design concepts, control structures, methods, arrays, classes, objects, inheritance, polymorphism, exception handling, graphical user interfaces, multithreading, characters, strings, files, streams. Rudiments of the Unified Modeling Language Software development assignments. (2 hours lecture, 2 hours laboratory)"
+    },
+    "CPSC 223P": {
+      "requirement_id": "lower_division_core",
+      "catalog_course_id": 618313,
+      "name": "Python Programming",
+      "unit_options": [
+        3
+      ],
+      "eligibility_text": "Prerequisite: GE Area 1B or 2A",
+      "typical_offering_text": "Fall/Spring",
+      "source": "course_pages",
+      "course_page_status": "available",
+      "description": "Concepts of computing, domain-specific problem solving with computing technologies. Methodologies, tools and the application development process. Variables, expressions, control flow, functions, standard libraries, packages, data structures, files, modularization, integration. Develop functional applications. (2 hours lecture, 2 hours lab per week)"
+    },
+    "CPSC 223W": {
+      "requirement_id": "lower_division_core",
+      "catalog_course_id": 619187,
+      "name": "Swift Programming",
+      "unit_options": [
+        3
+      ],
+      "eligibility_text": "Prerequisite: CPSC 131.",
+      "typical_offering_text": "Periodically",
+      "source": "course_pages",
+      "course_page_status": "available",
+      "description": "Introduction to Swift, a programming language primarily used to develop software for Apple operating systems. Introduces skills to learn a new programming language. (2 hours lecture, 2 hours lab per week)"
+    },
+    "CPSC 240": {
+      "requirement_id": "lower_division_core",
+      "catalog_course_id": 616120,
+      "name": "Computer Organization and Assembly Language",
+      "unit_options": [
+        3
+      ],
+      "eligibility_text": "Prerequisites: CPSC 131; MATH 170A or MATH 280; or graduate standing.",
+      "typical_offering_text": "Fall/Spring",
+      "source": "course_pages",
+      "course_page_status": "available",
+      "description": "Digital logic and architecture of a computer system, machine level representation of data, memory system organization, structure of low-level computer languages. Machine, assembly, and macro language programming. Principles of assembler operation, input-output programming, interrupt/exception handling. Laboratory programming assignments. (2 hours lecture, 2 hours laboratory)"
+    },
+    "CPSC 253": {
+      "requirement_id": "lower_division_core",
+      "catalog_course_id": 618325,
+      "name": "Cybersecurity Foundations and Principles",
+      "unit_options": [
+        3
+      ],
+      "eligibility_text": "Prerequisite: Computer Science major/minor or Computer Engineering student.",
+      "typical_offering_text": "Fall/Spring/Summer",
+      "source": "course_pages",
+      "course_page_status": "available",
+      "description": "Security goals, security systems, access controls, networks and security, integrity, cryptography fundamentals, authentication. Attacks: software, network, website; management considerations, security standards in government and industry; security issues in requirements, architecture, design, implementation, testing, operation, maintenance, acquisition and services."
+    },
+    "CPSC 254": {
+      "requirement_id": "cs_electives",
+      "catalog_course_id": 616122,
+      "name": "Applied Artificial Intelligence",
+      "unit_options": [
+        3
+      ],
+      "eligibility_text": "Prerequisite: GE Area 1B or 2A",
+      "typical_offering_text": "Spring",
+      "source": "course_pages",
+      "course_page_status": "available",
+      "description": "Concepts of Artificial Intelligence, application software and open-source projects. Understanding AI capabilities, AI applications, their impact and ethical issues. Identifying domain-specific problems and solving them with AI technologies and related open-source projects."
+    },
+    "CPSC 301": {
+      "requirement_id": "cs_electives",
+      "catalog_course_id": 616123,
+      "name": "Programming Lab Practicum",
+      "unit_options": [
+        2
+      ],
+      "eligibility_text": "Prerequisites: CPSC 131; Computer Science or Computer Engineering major or minor; or Computer Science or Computer Engineering graduate standing.",
+      "typical_offering_text": null,
+      "source": "course_pages",
+      "course_page_status": "available",
+      "description": "Intensive programming covering concepts learned in lower-division courses. Procedural and object oriented design, documentation, arrays, classes, file input/output, recursion, pointers, dynamic variables, data and file structures."
+    },
+    "CPSC 315": {
+      "requirement_id": "upper_division_core",
+      "catalog_course_id": 616125,
+      "name": "Professional Ethics in Computing",
+      "unit_options": [
+        3
+      ],
+      "eligibility_text": "Prerequisites: CPSC 131; Computer Science or Computer Engineering major or minor; or Computer Science or Computer Engineering graduate standing.",
+      "typical_offering_text": "Fall/Spring",
+      "source": "course_pages",
+      "course_page_status": "available",
+      "description": "Ethics and moral philosophy as applied to software and digital artifacts. Notions of rights, responsibilities, property, ownership, privacy, security, and professional ethics. Security obligations. Intellectual propertystatutes, licenses, and their terms. Oral and written reports are required."
+    },
+    "CPSC 323": {
+      "requirement_id": "upper_division_core",
+      "catalog_course_id": 616126,
+      "name": "Compilers and Languages",
+      "unit_options": [
+        3
+      ],
+      "eligibility_text": "Prerequisites: CPSC 131; Computer Science or Computer Engineering major or minor; or Computer Science or Computer Engineering graduate standing.",
+      "typical_offering_text": "Fall/Spring/Summer",
+      "source": "course_pages",
+      "course_page_status": "available",
+      "description": "Basic concepts of programming languages and principles of translation. Topics include history of programming languages, various programming paradigms, language design issues and criteria, design of compilers for modern programming languages."
+    },
+    "CPSC 332": {
+      "requirement_id": "upper_division_core",
+      "catalog_course_id": 616127,
+      "name": "File Structures and Database Systems",
+      "unit_options": [
+        3
+      ],
+      "eligibility_text": "Prerequisites: CPSC 131; Computer Science or Computer Engineering major or minor; or Computer Science or Computer Engineering graduate standing.",
+      "typical_offering_text": "Fall/Spring/Summer",
+      "source": "course_pages",
+      "course_page_status": "available",
+      "description": "Fundamental theories and design of database systems, the Structured Query Language (SQL), basic concepts and techniques of data organization in secondary storage. Topics include introduction to database systems, ER model, relational model, index structures and hashing techniques."
+    },
+    "CPSC 335": {
+      "requirement_id": "upper_division_core",
+      "catalog_course_id": 616128,
+      "name": "Algorithm Engineering",
+      "unit_options": [
+        3
+      ],
+      "eligibility_text": "Prerequisites: CPSC 131, MATH 170A, MATH 150A; Computer Science or Computer Engineering major or minor; or Computer Science or Computer Engineering graduate standing.",
+      "typical_offering_text": "Fall/Spring/Summer",
+      "source": "course_pages",
+      "course_page_status": "available",
+      "description": "Algorithm design using classical patterns: exhaustive search, divide and conquer, randomization, hashing, reduction, dynamic programming, and the greedy method. Asymptotic and experimental efficiency analysis. NP-completeness and decidability. Implementing algorithms to solve practical problems."
+    },
+    "CPSC 349": {
+      "requirement_id": "cs_electives",
+      "catalog_course_id": 618598,
+      "name": "Web Front-End Engineering",
+      "unit_options": [
+        3
+      ],
+      "eligibility_text": "Prerequisite: CPSC 131.",
+      "typical_offering_text": "Fall/Spring",
+      "source": "course_pages",
+      "course_page_status": "available",
+      "description": "Concepts and architecture of interactive web applications, including markup, stylesheets and behavior. Functional and object-oriented aspects of JavaScript. Model-view design patterns, templates and frameworks. Client-side technologies for asynchronous events, real-time interaction and access to back-end web services."
+    },
+    "CPSC 351": {
+      "requirement_id": "upper_division_core",
+      "catalog_course_id": 618711,
+      "name": "Operating Systems Concepts",
+      "unit_options": [
+        3
+      ],
+      "eligibility_text": "Prerequisite: CPSC 131, CPSC 240; or Computer Science or Computer Engineering graduate standing.",
+      "typical_offering_text": "Fall/Spring/Summer",
+      "source": "course_pages",
+      "course_page_status": "available",
+      "description": "Resource management, memory organization, input/output, control process synchronization and other concepts as related to the objectives of multi-user operating systems."
+    },
+    "CPSC 352": {
+      "requirement_id": "cs_electives",
+      "catalog_course_id": 618314,
+      "name": "Cryptography",
+      "unit_options": [
+        3
+      ],
+      "eligibility_text": "Prerequisites: MATH 170B, CPSC 131, CPSC 253; Computer Science or Computer Engineering major or minor; or Computer Science or Computer Engineering graduate standing.",
+      "typical_offering_text": "Fall/Spring",
+      "source": "course_pages",
+      "course_page_status": "available",
+      "description": "Introduction to cryptography and steganography. Encryption, cryptographic hashing, certificates, and signatures. Classical, symmetric-key, and public-key ciphers. Block modes of operation. Cryptanalysis including exhaustive search, man-in-the-middle, and birthday attacks. Programing projects involving implementation of cryptographic systems."
+    },
+    "CPSC 362": {
+      "requirement_id": "upper_division_core",
+      "catalog_course_id": 618712,
+      "name": "Foundations of Software Engineering",
+      "unit_options": [
+        3
+      ],
+      "eligibility_text": "Prerequisites: CPSC 131; Computer Science or Computer Engineering major or minor; or Computer Science or Computer Engineering graduate standing.",
+      "typical_offering_text": "Fall/Spring/Summer",
+      "source": "course_pages",
+      "course_page_status": "available",
+      "description": "Basic concepts, principles, methods, techniques and practices of software engineering. All aspects of the software engineering fields. Use Computer-Aided Software Engineering (CASE) tools."
+    },
+    "CPSC 375": {
+      "requirement_id": "cs_electives",
+      "catalog_course_id": 619023,
+      "name": "Introduction to Data Science and Big Data",
+      "unit_options": [
+        3
+      ],
+      "eligibility_text": "Prerequisites: Computer Science or Computer Engineering major or minor; or Data Science minor; or Computer Science or Computer engineering graduate standing; CPSC 223P or CPSC 131.",
+      "typical_offering_text": "Fall/Spring/Summer",
+      "source": "course_pages",
+      "course_page_status": "available",
+      "description": "Techniques for data preparation, exploratory analysis, statistical modeling, machine learning and visualization. Methods for analyzing different types of data, such as natural language and time-series, from emerging applications, including Internet-of-Things. Big data platforms. Projects with real-world data."
+    },
+    "CPSC 386": {
+      "requirement_id": "cs_electives",
+      "catalog_course_id": 616129,
+      "name": "Introduction to Game Design and Production",
+      "unit_options": [
+        3
+      ],
+      "eligibility_text": "Prerequisites: CPSC 121A, CPSC 121L; GE Area 2A; or Computer Science or Computer Engineering graduate standing.",
+      "typical_offering_text": "Fall/Spring/Summer",
+      "source": "course_pages",
+      "course_page_status": "available",
+      "description": "Current and future technologies and market trends in game design and production. Game technologies, basic building tools for games and the process of game design, development and production."
+    },
+    "CPSC 411": {
+      "requirement_id": "cs_electives",
+      "catalog_course_id": 618315,
+      "name": "Mobile Device Application Programming",
+      "unit_options": [
+        3
+      ],
+      "eligibility_text": "Prerequisite: CPSC 131 or Computer Science or Computer Engineering graduate standing.",
+      "typical_offering_text": "Fall/Spring/Summer",
+      "source": "course_pages",
+      "course_page_status": "available",
+      "description": "Introduction to developing applications for mobile devices, including but not limited to runtime environments, development tools and debugging tools used in creating applications for mobile devices. Use emulators in lab. Students must provide their own mobile devices."
+    },
+    "CPSC 411A": {
+      "requirement_id": "cs_electives",
+      "catalog_course_id": 619242,
+      "name": "Mobile Device Application Programming for Android",
+      "unit_options": [
+        3
+      ],
+      "eligibility_text": "Prerequisite: CPSC 131 or graduate standing.",
+      "typical_offering_text": "Fall/Spring",
+      "source": "course_pages",
+      "course_page_status": "available",
+      "description": "Introduction to developing applications for Android mobile devices, including but not limited to runtime environments, development tools and debugging tools used in creating applications for mobile devices. Use emulators in lab. Students must provide own mobile devices."
+    },
+    "CPSC 431": {
+      "requirement_id": "cs_electives",
+      "catalog_course_id": 616130,
+      "name": "Database and Applications",
+      "unit_options": [
+        3
+      ],
+      "eligibility_text": "Prerequisites: CPSC 332; Computer Science or Computer Engineering major or minor; or Computer Science or Computer Engineering graduate standing.",
+      "typical_offering_text": "Fall/Spring",
+      "source": "course_pages",
+      "course_page_status": "available",
+      "description": "Database design and application development techniques for a real world system. System analysis, requirement specifications, conceptual modeling, logic design, physical design and web interface development. Develop projects using contemporary database management system and web-based application development platform."
+    },
+    "CPSC 439": {
+      "requirement_id": "cs_electives",
+      "catalog_course_id": 618326,
+      "name": "Theory of Computation",
+      "unit_options": [
+        3
+      ],
+      "eligibility_text": "Prerequisites: CPSC 121A and CPSC 121L, or MATH 320; MATH 170B or MATH 280; or Computer Science or Computer Engineering graduate standing.",
+      "typical_offering_text": "Fall/Spring",
+      "source": "course_pages",
+      "course_page_status": "available",
+      "description": "Introduction to the theory of computation. Automata theory; finite state machines, context free grammars, and Turing machines; hierarchy of formal language classes. Computability theory and undecidable problems. Time complexity; P and NP-complete problems. Applications to software design and security."
+    },
+    "CPSC 440": {
+      "requirement_id": "cs_electives",
+      "catalog_course_id": 616131,
+      "name": "Computer System Architecture",
+      "unit_options": [
+        3
+      ],
+      "eligibility_text": "Prerequisites: CPSC 240; Computer Science or Computer Engineering major or minor; or Computer Science or Computer Engineering graduate standing.",
+      "typical_offering_text": "Fall/Spring",
+      "source": "course_pages",
+      "course_page_status": "available",
+      "description": "Computer performance, price/performance, instruction set design and examples. Processor design, pipelining, memory hierarchy design and input/output subsystems."
+    },
+    "CPSC 449": {
+      "requirement_id": "cs_electives",
+      "catalog_course_id": 616138,
+      "name": "Web Back-End Engineering",
+      "unit_options": [
+        3
+      ],
+      "eligibility_text": "Prerequisite: CPSC 332 or Computer Science or Computer Engineering graduate standing.",
+      "typical_offering_text": "Fall/Spring",
+      "source": "course_pages",
+      "course_page_status": "available",
+      "description": "Design and architecture of large-scale web applications. Techniques for scalability, session management and load balancing. Dependency injection, application tiers, message queues, web services and REST architecture. Caching and eventual consistency. Data models, partitioning and replication in relational and non-relational databases."
+    },
+    "CPSC 454": {
+      "requirement_id": "cs_electives",
+      "catalog_course_id": 618328,
+      "name": "Cloud Computing and Security",
+      "unit_options": [
+        3
+      ],
+      "eligibility_text": "Prerequisites: CPSC 351, CPSC 253; Computer Science or Computer Engineering major or minor; or Computer Science or Computer Engineering graduate standing.",
+      "typical_offering_text": "Fall/Spring",
+      "source": "course_pages",
+      "course_page_status": "available",
+      "description": "Cloud computing and cloud security, distributed computing, computer clusters, grid computing, virtual machines and virtualization, cloud computing platforms and deployment models, cloud programming and software environments, vulnerabilities and risks of cloud computing, cloud infrastructure protection, data privacy and protection."
+    },
+    "CPSC 455": {
+      "requirement_id": "cs_electives",
+      "catalog_course_id": 619054,
+      "name": "Web Security",
+      "unit_options": [
+        3
+      ],
+      "eligibility_text": "Prerequisites: CPSC 253, Computer Science or Computer Engineering major or minor; or Computer Science or Computer Engineering graduate standing.",
+      "typical_offering_text": "Fall/Spring",
+      "source": "course_pages",
+      "course_page_status": "available",
+      "description": "Web application security concepts, including authentication, access control, sensitive data protection, SQL attacks, cross-site scripting, and request forgery. Implement hands-on security mechanisms and testing."
+    },
+    "CPSC 456": {
+      "requirement_id": "cs_electives",
+      "catalog_course_id": 618324,
+      "name": "Network Security",
+      "unit_options": [
+        3
+      ],
+      "eligibility_text": "Prerequisites:CPSC 253, CPSC 351; Computer Science or Computer Engineering major or minor; or Computer Science or Computer Engineering graduate standing.",
+      "typical_offering_text": "Fall/Spring",
+      "source": "course_pages",
+      "course_page_status": "available",
+      "description": "Vulnerabilities of network protocols, attacks targeting confidentiality, integrity and availability of data transmitted across networks, and methods for diagnosing and closing security gaps through hands-on exercises. Aligns with the National Centers of Academic Excellence curriculum."
+    },
+    "CPSC 458": {
+      "requirement_id": "cs_electives",
+      "catalog_course_id": 618964,
+      "name": "Malware Analysis",
+      "unit_options": [
+        3
+      ],
+      "eligibility_text": "Prerequisite: CPSC 351 or Computer Science or Computer Engineering graduate standing.",
+      "typical_offering_text": "Fall/Spring",
+      "source": "course_pages",
+      "course_page_status": "available",
+      "description": "Introduction to principles and practices of malware analysis. Topics include static and dynamic code analysis, data decoding, analysis tools, debugging, shellcode analysis, reverse engineering of stealthy malware and written presentation of analysis results."
+    },
+    "CPSC 459": {
+      "requirement_id": "cs_electives",
+      "catalog_course_id": 619055,
+      "name": "Blockchain Technologies",
+      "unit_options": [
+        3
+      ],
+      "eligibility_text": "Prerequisites: CPSC 351, CPSC 352 or CPSC 253; Computer Science or Computer Engineering major or minor; or Computer Science or Computer Engineering graduate standing.",
+      "typical_offering_text": "Fall/Spring",
+      "source": "course_pages",
+      "course_page_status": "available",
+      "description": "Digital assets as a medium of exchange to secure financial transactions; decentralized and distributed ledgers that record verifiable transactions; smart contracts and Ethereum; Bitcoin mechanics and mining; the cryptocurrency ecosystem; blockchain mechanics and applications."
+    },
+    "CPSC 462": {
+      "requirement_id": "cs_electives",
+      "catalog_course_id": 616132,
+      "name": "Software Design",
+      "unit_options": [
+        3
+      ],
+      "eligibility_text": "Prerequisites: CPSC 362; Computer Science or Computer Engineering major or minor; or Computer Science or Computer Engineering graduate standing.",
+      "typical_offering_text": "Fall/Spring",
+      "source": "course_pages",
+      "course_page_status": "available",
+      "description": "Concepts of software modeling, software process and some tools. Object-oriented analysis and design and Unified process. Some computer-aided software engineering (CASE) tools will be recommended to use for doing homework assignments."
+    },
+    "CPSC 463": {
+      "requirement_id": "cs_electives",
+      "catalog_course_id": 616133,
+      "name": "Software Testing",
+      "unit_options": [
+        3
+      ],
+      "eligibility_text": "Prerequisites: CPSC 362; Computer Science or Computer Engineering major or minor; or Computer Science or Computer Engineering graduate standing.",
+      "typical_offering_text": "Fall/Spring",
+      "source": "course_pages",
+      "course_page_status": "available",
+      "description": "Software testing techniques, reporting problems effectively and planning testing projects. Students apply what they learned throughout the course to a sample application that is either commercially available or under development."
+    },
+    "CPSC 464": {
+      "requirement_id": "cs_electives",
+      "catalog_course_id": 616134,
+      "name": "Software Architecture",
+      "unit_options": [
+        3
+      ],
+      "eligibility_text": "Prerequisites: CPSC 362; Computer Science or Computer Engineering major or minor; or Computer Science or Computer Engineering graduate standing.",
+      "typical_offering_text": "Fall/Spring",
+      "source": "course_pages",
+      "course_page_status": "available",
+      "description": "Basic principles and practices of software design and architecture. High-level design, software architecture, documenting software architecture, software and architecture evaluation, software product lines and some considerations beyond software architecture."
+    },
+    "CPSC 466": {
+      "requirement_id": "cs_electives",
+      "catalog_course_id": 616135,
+      "name": "Software Process",
+      "unit_options": [
+        3
+      ],
+      "eligibility_text": "Prerequisite: CPSC 362 or Computer Science or Computer Engineering graduate standing.",
+      "typical_offering_text": "Fall/Spring",
+      "source": "course_pages",
+      "course_page_status": "available",
+      "description": "Practical guidance for improving the software development process. How to establish, maintain and improve software processes. Exposure to agile processes, ISO 12207 and CMMI."
+    },
+    "CPSC 471": {
+      "requirement_id": "upper_division_core",
+      "catalog_course_id": 616136,
+      "name": "Computer Communications",
+      "unit_options": [
+        3
+      ],
+      "eligibility_text": "Prerequisites: CPSC 351; Computer Science or Computer Engineering major or minor; or Computer Science or Computer Engineering graduate standing.",
+      "typical_offering_text": "Fall/Spring/Summer",
+      "source": "course_pages",
+      "course_page_status": "available",
+      "description": "Introduction to digital data communications. Terminology, networks and their components, common-carrier services, telecommunication facilities, terminals, error control, multiplexing and concentration techniques."
+    },
+    "CPSC 474": {
+      "requirement_id": "cs_electives",
+      "catalog_course_id": 616137,
+      "name": "Parallel and Distributed Computing",
+      "unit_options": [
+        3
+      ],
+      "eligibility_text": "Prerequisites: CPSC 351; Computer Science or Computer Engineering major or minor; or Computer Science or Computer Engineering graduate standing.",
+      "typical_offering_text": "Fall/Spring",
+      "source": "course_pages",
+      "course_page_status": "available",
+      "description": "Concepts of distributed computing; distributed memory and shared memory architectures; parallel programming techniques; inter-process communication and synchronization; programming for parallel architectures such as multi-core and GPU platforms; project involving distributed application development."
+    },
+    "CPSC 476": {
+      "requirement_id": "cs_electives",
+      "catalog_course_id": 623698,
+      "name": "Edge AI: Principles and Practices",
+      "unit_options": [
+        3
+      ],
+      "eligibility_text": "Prerequisite: CPSC 362 or Computer Science graduate standing.",
+      "typical_offering_text": null,
+      "source": "course_pages",
+      "course_page_status": "available",
+      "description": "Edge AI principles and applications in real-world scenarios. Various open-source software frameworks and AI models used for developing Edge AI applications. Key programming languages, design patterns and open-source tools for edge AI apps."
+    },
+    "CPSC 479": {
+      "requirement_id": "cs_electives",
+      "catalog_course_id": 618617,
+      "name": "Introduction to High Performance Computing",
+      "unit_options": [
+        3
+      ],
+      "eligibility_text": "Prerequisites: CPSC 351 Computer Science or Computer Engineering major or minor; or Computer Science or Computer Engineering graduate standing.",
+      "typical_offering_text": "Fall/Spring",
+      "source": "course_pages",
+      "course_page_status": "available",
+      "description": "Introduction to the concepts of high-performance computing and the paradigms of parallel programming in a high level programming language, design and implementation of parallel algorithms on distributed memory, machine learning techniques on large data sets, implementation of parallel algorithms."
+    },
+    "CPSC 481": {
+      "requirement_id": "upper_division_core",
+      "catalog_course_id": 616139,
+      "name": "Artificial Intelligence",
+      "unit_options": [
+        3
+      ],
+      "eligibility_text": "Prerequisites: CPSC 335, MATH 338; Computer Science or Computer Engineering major or minor; or Computer Science or Computer Engineering graduate standing.",
+      "typical_offering_text": "Fall/Spring/Summer",
+      "source": "course_pages",
+      "course_page_status": "available",
+      "description": "Using computers to simulate human intelligence. Production systems, pattern recognition, problem solving, searching game trees, knowledge representation and logical reasoning. Programming in AI environments."
+    },
+    "CPSC 483": {
+      "requirement_id": "cs_electives",
+      "catalog_course_id": 616140,
+      "name": "Introduction to Machine Learning",
+      "unit_options": [
+        3
+      ],
+      "eligibility_text": "Prerequisites: Computer Science or Computer Engineering major or minor; or Data Science minor; or Computer Science or Computer engineering graduatestanding; CPSC 375, MATH 237 or CPSC 335; MATH 338, PSYC 201, PUBH 349, ISDS 210 or EGEC 323.",
+      "typical_offering_text": "Fall/Spring",
+      "source": "course_pages",
+      "course_page_status": "available",
+      "description": "Design, implement and analyze machine learning algorithms, including supervised learning and unsupervised learning algorithms. Methods to address uncertainty. Projects with real-world data."
+    },
+    "CPSC 484": {
+      "requirement_id": "cs_electives",
+      "catalog_course_id": 616141,
+      "name": "Principles of Computer Graphics",
+      "unit_options": [
+        3
+      ],
+      "eligibility_text": "Prerequisites: CPSC 131, MATH 150B, MATH 170B, junior or senior standing; Computer Science or Computer Engineering major or minor; or Computer Science or Computer Engineering graduate standing.",
+      "typical_offering_text": "Fall/Spring",
+      "source": "course_pages",
+      "course_page_status": "available",
+      "description": "Examine and analyze computer graphics, software structures, display processor organization, graphical input/output devices, display files. Algorithmic techniques for clipping, windowing, character generation and viewpoint transformation."
+    },
+    "CPSC 485": {
+      "requirement_id": "cs_electives",
+      "catalog_course_id": 616142,
+      "name": "Computational Bioinformatics",
+      "unit_options": [
+        3
+      ],
+      "eligibility_text": "Prerequisites: CPSC 131; Computer Science or Computer Engineering major or minor; or Computer Science or Computer Engineering graduate standing.",
+      "typical_offering_text": "Fall/Spring",
+      "source": "course_pages",
+      "course_page_status": "available",
+      "description": "Algorithmic approaches to biological problems. Specific topics include motif finding, genome rearrangement, DNA sequence comparison, sequence alignment, DNA sequencing, repeat finding and gene expression analysis."
+    },
+    "CPSC 486": {
+      "requirement_id": "cs_electives",
+      "catalog_course_id": 616143,
+      "name": "Game Programming",
+      "unit_options": [
+        3
+      ],
+      "eligibility_text": "Prerequisites: CPSC 386, CPSC 484; Computer Science or Computer Engineering major or minor; or Computer Science or Computer Engineering graduate standing.",
+      "typical_offering_text": "Fall/Spring",
+      "source": "course_pages",
+      "course_page_status": "available",
+      "description": "Survey of data structures and algorithms used for real-time rendering and computer game programming. Build upon existing mathematics and programming knowledge to create interactive graphics programs."
+    },
+    "CPSC 487": {
+      "requirement_id": "cs_electives",
+      "catalog_course_id": 619374,
+      "name": "Computational Epidemiology",
+      "unit_options": [
+        3
+      ],
+      "eligibility_text": "Prerequisite: CPSC 223P; undergraduate major/min or in Computer Science, Biology, Mathematics or Public Health; or graduate standing.",
+      "typical_offering_text": null,
+      "source": "course_pages",
+      "course_page_status": "available",
+      "description": "Applying computational methods to problems in the field of epidemiology. Developing computational tools for modeling, simulating, predicting and visualizing the spread of diseases, using techniques from different areas of computer science."
+    },
+    "CPSC 488": {
+      "requirement_id": "cs_electives",
+      "catalog_course_id": 619375,
+      "name": "Natural Language Processing",
+      "unit_options": [
+        3
+      ],
+      "eligibility_text": "Prerequisite: MATH 170B; MATH 338; CPSC 131 or CPSC 375; Computer Science or Computer Engineering major or minor; or Computer Science or Computer Engineering graduate standing.",
+      "typical_offering_text": "Fall",
+      "source": "course_pages",
+      "course_page_status": "available",
+      "description": "Concepts of natural language, natural language processing, understanding and generation. Designing and building various language models using computational approaches to solve common natural language problems, as well as other real-world problems."
+    },
+    "CPSC 490": {
+      "requirement_id": "upper_division_core",
+      "catalog_course_id": 619085,
+      "name": "Undergraduate Seminar in Computer Science",
+      "unit_options": [
+        3
+      ],
+      "eligibility_text": "Prerequisites: CPSC 362, junior or senior standing, Computer Science major.",
+      "typical_offering_text": "Fall/Spring/Summer",
+      "source": "course_pages",
+      "course_page_status": "available",
+      "description": "Review of foundational computer science theories and principles, real-world application development methods and processes, and industry practices. Survey of modern computing technologies. Research methods. Identification of research or practical application problems. Writing and presenting a proposal for a capstone project."
+    },
+    "CPSC 491": {
+      "requirement_id": "upper_division_core",
+      "catalog_course_id": 619086,
+      "name": "Senior Capstone Project in Computer Science",
+      "unit_options": [
+        3
+      ],
+      "eligibility_text": "Prerequisite: CPSC 490.",
+      "typical_offering_text": "Fall/Spring",
+      "source": "course_pages",
+      "course_page_status": "available",
+      "description": "A computer science research or real-world level of application development project. Business communication. Presenting the results to a wide range of audiences. Demonstrating the culminating experience of the practicum in computer science. Writing a final project report and technical documents such as user manuals, installation guides, feasibility study reports."
+    },
+    "CPSC 499": {
+      "requirement_id": "cs_electives",
+      "catalog_course_id": 616145,
+      "name": "Independent Study",
+      "unit_options": [
+        1,
+        2,
+        3
+      ],
+      "eligibility_text": null,
+      "typical_offering_text": "Fall/Spring",
+      "source": "course_pages",
+      "course_page_status": "available",
+      "unit_selection_requires_verification": true,
+      "additional_eligibility_notes": [
+        "Requires the Computer Science chair’s approval.",
+        "Catalog lists up to nine units of undergraduate repeat credit; verify major application separately."
+      ],
+      "description": "Special topic in computer science, selected in consultation with and completed under the supervision of instructor. May be repeated for a maximum of 9 units of Undergraduate credit. Requires approval by the Computer Science chair."
+    },
+    "EGGN 495": {
+      "requirement_id": "cs_electives",
+      "catalog_course_id": 618150,
+      "name": "Professional Practice",
+      "unit_options": [
+        1,
+        2,
+        3
+      ],
+      "eligibility_text": "Prerequisites: Engineering major; junior or senior standing.",
+      "typical_offering_text": "Fall/Spring/Summer",
+      "source": "course_pages",
+      "course_page_status": "available",
+      "unit_selection_requires_verification": true,
+      "additional_eligibility_notes": [
+        "The course page requires Engineering major and junior or senior standing. Verify eligibility for a CS student.",
+        "At most three credit units."
+      ],
+      "description": "Professional engineering work in industry or government. Written report required. May be taken for credit for a maximum of three units. Applicable towards bachelor’s degree programs. Not for credit in the graduate program."
+    },
+    "GEOL 101": {
+      "requirement_id": "math_science_electives",
+      "catalog_course_id": 616570,
+      "name": "Introduction to Geology",
+      "unit_options": [
+        3
+      ],
+      "eligibility_text": null,
+      "typical_offering_text": "Fall/Spring/Summer",
+      "source": "course_pages",
+      "course_page_status": "available",
+      "description": "Introduction to the science of rocks, fossils, volcanoes, earthquakes, landscapes and oceans. Natural hazards, geology in everyday life and geology as field of practice. High school algebra recommended."
+    },
+    "GEOL 101L": {
+      "requirement_id": "math_science_electives",
+      "catalog_course_id": 616571,
+      "name": "Introduction to Geology Laboratory",
+      "unit_options": [
+        1
+      ],
+      "eligibility_text": "Pre- or corequisite: GEOL 100, GEOL 101 or GEOL 110T.",
+      "typical_offering_text": "Fall/Spring/Summer",
+      "source": "course_pages",
+      "course_page_status": "available",
+      "science_lab_format": "standalone",
+      "description": "Hands-on analysis and evaluation of rocks, maps, geologic time and Earth processes. Natural hazards, geology in everyday life and scientific inquiry."
+    },
+    "GEOL 201": {
+      "requirement_id": "math_science_electives",
+      "catalog_course_id": 616574,
+      "name": "Earth History",
+      "unit_options": [
+        3
+      ],
+      "eligibility_text": "Prerequisite: GEOL 101L or GEOL 102.",
+      "typical_offering_text": "Fall/Spring",
+      "source": "course_pages",
+      "course_page_status": "available",
+      "description": "Evolution of Earth as interpreted from rocks, fossils and geologic structures. Plate tectonics provides a unifying theme for consideration of mountain building, evolution of life and ancient environments. (2 hours lecture, 3 hours laboratory, field trips)"
+    },
+    "GEOL 201L": {
+      "requirement_id": "math_science_electives",
+      "catalog_course_id": 616575,
+      "name": "Earth History Supplemental Lab",
+      "unit_options": [
+        1
+      ],
+      "eligibility_text": "Corequisite: GEOL 201.",
+      "typical_offering_text": "Fall/Spring",
+      "source": "course_pages",
+      "course_page_status": "available",
+      "science_lab_format": "standalone",
+      "description": "Supervised research on topics related to Earth history. Project will result in a term paper and/or web page. (3 hours laboratory, field trips)"
+    },
+    "HONR 201B": {
+      "requirement_id": "government_graduation_requirement",
+      "catalog_course_id": 618131,
+      "name": "Honors Seminar: American Institutions and Values since 1877",
+      "unit_options": [
+        3
+      ],
+      "eligibility_text": null,
+      "typical_offering_text": null,
+      "source": "degree_requirements",
+      "course_page_status": "fetch_failed",
+      "description": "Critically examines the development of American institutions and values from Reconstruction to present day, with particular reference to California government and politics. The interaction, conflict and cooperation of diverse groups with specific attention to race, ethnicity, gender and class."
+    },
+    "MATH 150A": {
+      "requirement_id": "required_math",
+      "catalog_course_id": 617113,
+      "name": "Calculus I",
+      "unit_options": [
+        4
+      ],
+      "eligibility_text": "Prerequisite: passing score on ALEKS; or passing score or exemption on MQE; or MATH 125 with “C” (2.0) or better; or MATH 115, MATH 116, both with a “C” (2.0) or better; or MATH 115A, MATH 115B,MATH 116, all with a “C” (2.0) or better.",
+      "typical_offering_text": "Fall/Spring/Summer",
+      "source": "course_pages",
+      "course_page_status": "available",
+      "description": "Properties of functions. The limit, derivative and definite integral concepts; applications of the derivative, techniques and applications of integration. Six units of credit are given for both MATH 130 and MATH 150A, or for both MATH 135 and MATH 150A. Biology, geology and earth science majors who pass ALEKS must take MATH 130. CBE majors who pass ALEKS must take MATH 135."
+    },
+    "MATH 150B": {
+      "requirement_id": "required_math",
+      "catalog_course_id": 617114,
+      "name": "Calculus II",
+      "unit_options": [
+        4
+      ],
+      "eligibility_text": "Prerequisite: MATH 150A.",
+      "typical_offering_text": "Fall/Spring/Summer",
+      "source": "course_pages",
+      "course_page_status": "available",
+      "description": "Techniques of integration, improper integrals and applications of integration. Introduction to differential equations. Parametric equations, sequences and series."
+    },
+    "MATH 170A": {
+      "requirement_id": "required_math",
+      "catalog_course_id": 617120,
+      "name": "Mathematical Structures I",
+      "unit_options": [
+        3
+      ],
+      "eligibility_text": null,
+      "typical_offering_text": "Fall/Spring",
+      "source": "course_pages",
+      "course_page_status": "available",
+      "additional_eligibility_notes": [
+        "Four years of high school mathematics required."
+      ],
+      "description": "First of two semesters of fundamental discrete mathematical concepts and techniques needed in computer-related disciplines. Logic, truth tables, elementary set theory, proof techniques, combinatorics, Boolean algebra, recursion and graph theory. Must have completed four years of high school mathematics."
+    },
+    "MATH 170B": {
+      "requirement_id": "required_math",
+      "catalog_course_id": 617121,
+      "name": "Mathematical Structures II",
+      "unit_options": [
+        3
+      ],
+      "eligibility_text": null,
+      "typical_offering_text": "Fall/Spring",
+      "source": "course_pages",
+      "course_page_status": "available",
+      "description": "Second of two semesters of fundamental discrete mathematical concepts and techniques needed in computer-related disciplines, focusing on linear algebra."
+    },
+    "MATH 250A": {
+      "requirement_id": "math_science_electives",
+      "catalog_course_id": 617118,
+      "name": "Calculus III",
+      "unit_options": [
+        4
+      ],
+      "eligibility_text": "Prerequisite: MATH 106 or MATH 150B.",
+      "typical_offering_text": "Fall/Spring/Summer",
+      "source": "course_pages",
+      "course_page_status": "available",
+      "description": "Calculus of functions of several variables. Partial derivatives and multiple integrals with applications. Parametric curves, vector-valued functions, vector fields, line integrals, Green’s Theorem, Stokes’ theorem, the Divergence Theorem, vectors and the geometry of 3-space."
+    },
+    "MATH 250B": {
+      "requirement_id": "math_science_electives",
+      "catalog_course_id": 617119,
+      "name": "Introduction to Linear Algebra and Differential Equations",
+      "unit_options": [
+        4
+      ],
+      "eligibility_text": "Prerequisite: MATH 250A.",
+      "typical_offering_text": "Fall/Spring/Summer",
+      "source": "course_pages",
+      "course_page_status": "available",
+      "description": "Introduction to the solutions of ordinary differential equations and their relationship to linear algebra. Topics include matrix algebra, systems of linear equations, vector spaces, linear independence, linear transformations and eigenvalues."
+    },
+    "MATH 335": {
+      "requirement_id": "cs_electives",
+      "catalog_course_id": 617130,
+      "name": "Mathematical Probability",
+      "unit_options": [
+        4
+      ],
+      "eligibility_text": "Prerequisite: MATH 250A with a “C” (2.0) or better.",
+      "typical_offering_text": "Fall/Spring/Summer",
+      "source": "course_pages",
+      "course_page_status": "available",
+      "description": "Probability theory; discrete, continuous and multivariate probability distributions, independence, conditional probability distribution, expectation, moment generating functions, functions of random variables and the central limit theorem."
+    },
+    "MATH 338": {
+      "requirement_id": "required_math",
+      "catalog_course_id": 617131,
+      "name": "Statistics Applied to Natural Sciences",
+      "unit_options": [
+        4
+      ],
+      "eligibility_text": "Prerequisite: MATH 106, MATH 130 or MATH 150B.",
+      "typical_offering_text": "Fall/Spring",
+      "source": "course_pages",
+      "course_page_status": "available",
+      "description": "Introduction to the theory and application of statistics. Elementary probability, estimation, hypothesis testing, regression, variance analysis, non-parametric tests. Computer-aided analysis of real data. Graphical techniques, generating and interpreting statistical output, presentation of analysis."
+    },
+    "MATH 340": {
+      "requirement_id": "cs_electives",
+      "catalog_course_id": 617132,
+      "name": "Numerical Analysis",
+      "unit_options": [
+        4
+      ],
+      "eligibility_text": "Prerequisites: MATH 250A; MATH 207 or MATH 250B; MATH 107 and MATH 207, or CPSC 120A and CPSC 120L, or MATH 320, or CPSC 121.",
+      "typical_offering_text": "Fall/Spring",
+      "source": "course_pages",
+      "course_page_status": "available",
+      "description": "Approximate numerical solutions of systems of linear and nonlinear equations, interpolation theory, numerical differentiation and integration, numerical solution of ordinary differential equations. Computer coding of numerical methods."
+    },
+    "MATH 370": {
+      "requirement_id": "cs_electives",
+      "catalog_course_id": 617134,
+      "name": "Mathematical Model Building",
+      "unit_options": [
+        4
+      ],
+      "eligibility_text": "Prerequisites: MATH 250A; MATH 207 or MATH 250B; MATH 107 and MATH 207, or CPSC 120A and CPSC 120L, or MATH 320, or CPSC 121; all with a “C” (2.0) or better.",
+      "typical_offering_text": "Fall",
+      "source": "course_pages",
+      "course_page_status": "available",
+      "description": "Introduction to mathematical models in science and engineering. Dimensional analysis, discrete and continuous dynamical systems, and numerous other topics. Emphasizes deriving equations and using mathematical tools to make predictions."
+    },
+    "PHYS 225": {
+      "requirement_id": "math_science_electives",
+      "catalog_course_id": 617684,
+      "name": "Fundamental Physics: Mechanics",
+      "unit_options": [
+        3
+      ],
+      "eligibility_text": "Corequisites: MATH 150A, PHYS 225L.",
+      "typical_offering_text": "Fall/Spring/Summer",
+      "source": "course_pages",
+      "course_page_status": "available",
+      "description": "Classical Newtonian mechanics; linear and circular motion; energy; linear/angular momentum; systems of particles; rigid body motion; wave motion and sound."
+    },
+    "PHYS 225L": {
+      "requirement_id": "math_science_electives",
+      "catalog_course_id": 617685,
+      "name": "Fundamental Physics: Laboratory",
+      "unit_options": [
+        1
+      ],
+      "eligibility_text": "Corequisite: PHYS 225.",
+      "typical_offering_text": "Fall/Spring/Summer",
+      "source": "course_pages",
+      "course_page_status": "available",
+      "science_lab_format": "standalone",
+      "description": "Laboratory for PHYS 225. Instructional fee required. (3 hours laboratory)"
+    },
+    "PHYS 226": {
+      "requirement_id": "math_science_electives",
+      "catalog_course_id": 617686,
+      "name": "Fundamental Physics: Electricity and Magnetism",
+      "unit_options": [
+        3
+      ],
+      "eligibility_text": "Prerequisite: PHYS 225 with a “C” (2.0) or better. Corequisites: MATH 150B, PHYS 226L.",
+      "typical_offering_text": "Fall/Spring/Summer",
+      "source": "course_pages",
+      "course_page_status": "available",
+      "description": "Electrostatics, electric potential, capacitance, dielectrics, electrical circuits, resistance, emf, electromagnetic induction, magnetism and magnetic materials, and introduction to Maxwell’s equations."
+    },
+    "PHYS 226L": {
+      "requirement_id": "math_science_electives",
+      "catalog_course_id": 617687,
+      "name": "Fundamental Physics: Laboratory",
+      "unit_options": [
+        1
+      ],
+      "eligibility_text": "Corequisite: PHYS 226.",
+      "typical_offering_text": "Fall/Spring/Summer",
+      "source": "course_pages",
+      "course_page_status": "available",
+      "science_lab_format": "standalone",
+      "description": "Laboratory for PHYS 226. Instructional fee required. (3 hours laboratory)"
+    },
+    "PHYS 227": {
+      "requirement_id": "math_science_electives",
+      "catalog_course_id": 617688,
+      "name": "Fundamental Physics: Waves, Optics, and Modern Physics",
+      "unit_options": [
+        1,
+        2,
+        3
+      ],
+      "eligibility_text": "Prerequisite: PHYS 226 with a “C” (2.0) or better. Corequisite: PHYS 227L, except for Biochemistry, Chemistry and Mechanical Engineering majors, who may enroll for one unit (optics component); all others must enroll for three units.",
+      "typical_offering_text": "Fall/Spring",
+      "source": "course_pages",
+      "course_page_status": "available",
+      "unit_selection_requires_verification": false,
+      "cs_major_units": 3,
+      "description": "Geometrical and physical optics, wave phenomena; quantum physics, including the photoelectric effect, line spectra and the Bohr atom; the wave nature of matter, Schroedinger’s equation and solutions; the Uncertainty Principle, special theory of relativity."
+    },
+    "PHYS 227L": {
+      "requirement_id": "math_science_electives",
+      "catalog_course_id": 617689,
+      "name": "Fundamental Physics: Laboratory",
+      "unit_options": [
+        1
+      ],
+      "eligibility_text": "Corequisite: PHYS 227.",
+      "typical_offering_text": "Fall/Spring",
+      "source": "course_pages",
+      "course_page_status": "available",
+      "science_lab_format": "standalone",
+      "description": "Laboratory for PHYS 227. Instructional fee required. (3 hours laboratory)"
+    },
+    "POSC 100": {
+      "requirement_id": "government_graduation_requirement",
+      "catalog_course_id": 617718,
+      "name": "American Government",
+      "unit_options": [
+        3
+      ],
+      "eligibility_text": null,
+      "typical_offering_text": null,
+      "source": "degree_requirements",
+      "course_page_status": "fetch_failed",
+      "description": "U.S. and California political foundations, institutions and behavior. Constitutional, historical, social science or cultural perspectives, including policy formation and the role of race, immigration and other demographic factors. Satisfies graduation requirements in U.S. Constitution and California state and local government."
+    }
+  }
+}
