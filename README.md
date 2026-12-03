@@ -66,7 +66,6 @@ Keep `frontend/dist` with the source when committing UI changes so the demo can 
 | `frontend/src/` | React interface and typed API client |
 | `frontend/dist/` | Built frontend served by Python |
 | `data/catalog.json` | Degree requirements, course descriptions, prerequisites, and typical offerings |
-| `csuf_cs_course_descriptions_2026_2027.csv` | Source spreadsheet for course descriptions |
 | `tests/` | Audit parsing, planning, and upload tests |
 
 This is an independent student project.
