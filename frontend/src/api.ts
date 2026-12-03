@@ -30,17 +30,44 @@ export type Plan = {
   }[];
   warnings: string[];
 };
-export async function getPlan(file?: File): Promise<Plan> {
+const auditStream = "application/x-ndjson";
+
+export async function getPlan(
+  file?: File,
+  onStatus?: (status: string) => void,
+): Promise<Plan> {
   const res = await fetch(
     "/api/" + (file ? "audit" : "sample"),
     file
       ? {
           method: "POST",
-          headers: { "Content-Type": "application/pdf" },
+          headers: { "Content-Type": "application/pdf", Accept: auditStream },
           body: file,
         }
       : {},
   );
+  if (res.ok && res.headers.get("Content-Type") === auditStream && res.body) {
+    const reader = res.body.pipeThrough(new TextDecoderStream()).getReader();
+    let pending = "";
+    try {
+      while (true) {
+        const { done, value } = await reader.read();
+        if (done) break;
+        const lines = (pending + value).split("\n");
+        pending = lines.pop() ?? "";
+        for (const line of lines) {
+          const event = JSON.parse(line);
+          if (event.status) onStatus?.(event.status);
+          if (event.error) throw Error(event.error);
+          if (event.plan) return event.plan;
+        }
+      }
+      throw Error("The advisor stopped before returning a plan. Please try again.");
+    } finally {
+      await reader.cancel().catch(() => {});
+      reader.releaseLock();
+    }
+  }
   const data = await res.json().catch(() => null);
   if (!res.ok || !data)
     throw Error(data?.error || "The local advisor server is unavailable.");

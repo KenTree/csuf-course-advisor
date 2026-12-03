@@ -10,10 +10,11 @@ from zoneinfo import ZoneInfo
 
 from .advising import ROOT, plan
 from .documents import extract_pdf
-from .model import parse
+from .model import parse, rank
 from .sample import sample
 
 LOCK = threading.BoundedSemaphore(1)
+AUDIT_STREAM = "application/x-ndjson"
 
 
 def next_semester():
@@ -24,6 +25,10 @@ def next_semester():
 
 
 class Handler(SimpleHTTPRequestHandler):
+    def send_event(self, **event):
+        self.wfile.write((json.dumps(event) + "\n").encode())
+        self.wfile.flush()
+
     def send_json(self, code, body):
         data = json.dumps(body).encode()
         self.send_response(code)
@@ -50,24 +55,50 @@ class Handler(SimpleHTTPRequestHandler):
             return self.send_json(
                 429, {"error": "Another audit is processing. Please try again shortly."}
             )
+        streaming = False
         try:
             term = next_semester()
             length = int(self.headers.get("Content-Length", "0"))
             if not 0 < length <= 16 * 1024 * 1024:
                 return self.send_json(413, {"error": "Choose a PDF up to 16 MB."})
-            text = extract_pdf(self.rfile.read(length))
-            self.send_json(200, plan(parse(text, term), term))
+            pdf = self.rfile.read(length)
+            streaming = self.headers.get("Accept") == AUDIT_STREAM
+            if streaming:
+                self.send_response(200)
+                self.send_header("Content-Type", AUDIT_STREAM)
+                self.send_header("Cache-Control", "no-store")
+                self.end_headers()
+                self.send_event(status="Extracting text from your TDA PDF…")
+            text = extract_pdf(pdf)
+            if streaming:
+                self.send_event(status="Parsing your degree audit…")
+                audit = parse(text, term, on_model=partial(
+                    self.send_event, status="Interpreting your audit with local Ollama…"
+                ))
+                self.send_event(status="Checking degree requirements and ranking course options…")
+                result = plan(audit, term, ranking=partial(rank, on_model=partial(
+                    self.send_event, status="Checking course prerequisites with local Ollama…"
+                )))
+                self.send_event(plan=result)
+            else:
+                self.send_json(200, plan(parse(text, term), term))
+        except (BrokenPipeError, ConnectionResetError):
+            pass
         except (KeyError, TypeError, IndexError, json.JSONDecodeError):
-            self.send_json(
-                422,
-                {
-                    "error": "Ollama returned incomplete audit data. Retry with an expanded audit."
-                },
+            self.send_audit_error(
+                streaming,
+                "Ollama returned incomplete audit data. Retry with an expanded audit.",
             )
         except ValueError as exc:
-            self.send_json(422, {"error": str(exc)})
+            self.send_audit_error(streaming, str(exc))
         finally:
             LOCK.release()
+
+    def send_audit_error(self, streaming, message):
+        if streaming:
+            self.send_event(error=message)
+        else:
+            self.send_json(422, {"error": message})
 
 
 if __name__ == "__main__":

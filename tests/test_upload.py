@@ -15,7 +15,10 @@ class UploadFlow(unittest.TestCase):
             "recognized": True,
             "catalog": "Fall 2026",
             "ge": "remaining",
-            "rows": [],
+            "rows": [
+                {"id": course, "term": "2026-fall", "grade": grade, "units": 3, "group": "other"}
+                for course, grade in [("CPSC 131", "D"), ("MATH 170A", "A"), ("MATH 150A", "A")]
+            ],
             "groups": [
                 {
                     "id": group,
@@ -63,6 +66,26 @@ class UploadFlow(unittest.TestCase):
                     ["CPSC 335"],
                 )
                 self.assertTrue(data["recommendations"][0]["conditional"])
+                client.close()
+
+                client.request(
+                    "POST", "/api/audit", b"%PDF-test",
+                    {"Content-Type": "application/pdf", "Accept": "application/x-ndjson"},
+                )
+                res = client.getresponse()
+                self.assertEqual(res.getheader("Content-Type"), "application/x-ndjson")
+                events = [json.loads(line) for line in res]
+                self.assertEqual(
+                    [event["status"] for event in events[:-1]],
+                    [
+                        "Extracting text from your TDA PDF…",
+                        "Parsing your degree audit…",
+                        "Interpreting your audit with local Ollama…",
+                        "Checking degree requirements and ranking course options…",
+                        "Checking course prerequisites with local Ollama…",
+                    ],
+                )
+                self.assertEqual(events[-1], {"plan": data})
                 client.close()
         finally:
             server.shutdown()

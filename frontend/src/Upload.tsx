@@ -37,10 +37,10 @@ export function Upload({ done }: { done: (p: Plan, sample: boolean) => void }) {
     }
     busy.current = true;
     setLoading(
-      file ? "Reading your degree audit…" : "Opening the sample audit…",
+      file ? "Uploading your TDA PDF…" : "Opening the sample audit…",
     );
     try {
-      done(await getPlan(file), !file);
+      done(await getPlan(file, setLoading), !file);
     } catch (e) {
       setError(e instanceof Error ? e.message : "Please try again.");
     } finally {
@@ -124,11 +124,15 @@ export function Upload({ done }: { done: (p: Plan, sample: boolean) => void }) {
             Try sample audit <Icon name="arrow" size={16} />
           </button>
         </div>
-        {(loading || error) && (
-          <p role="status" className="status">
-            {error || loading}
-          </p>
-        )}
+        <div role="status">
+          {loading && (
+            <p className="status loading-status">
+              <span className="loading-spinner" aria-hidden="true" />
+              {loading}
+            </p>
+          )}
+          {error && <p className="status">{error}</p>}
+        </div>
       </section>
     </main>
   );

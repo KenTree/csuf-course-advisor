@@ -561,8 +561,8 @@ def repair_groups(parts, evidence, text, term, sections):
             evidence["rows"].extend(r for r in part["rows"] if r["group"] in missing)
 
 
-def parse(text, term):
-    audit = parse_audit(text, term)
+def parse(text, term, on_model=None):
+    audit = parse_audit(text, term, on_model)
     if audit["ge"] == "remaining":
         audit["ge_units"] = printed_ge_units(text)
     return audit
@@ -590,7 +590,7 @@ def printed_ge_units(text):
     return {"required": required, "earned": earned, "remaining": max(0, required - earned)}
 
 
-def parse_audit(text, term):
+def parse_audit(text, term, on_model=None):
     printed = printed_major(text, term)
     if printed and re.search(r"^PROGRAM CODE:[ \t]+BS CPSC\b", text, re.I | re.M):
         history = {
@@ -612,6 +612,8 @@ def parse_audit(text, term):
             **evidence, "groups": [], "rows": list(printed_rows(text.upper(), "other")),
         }
         return merge_parts([evidence, history])
+    if on_model is not None:
+        on_model()
     # Keep the compact request for short exports with no recognizable section headings.
     if not printed and not sections and len(text) <= 3500:
         try:
@@ -711,7 +713,7 @@ def simple_prerequisites(course, rows, term):
     return None if requirements <= completed | pending | uncertain else "ineligible"
 
 
-def rank(audit, candidates, term):
+def rank(audit, candidates, term, on_model=None):
     # Keep course families together so the model sees related labs and lectures.
     families = {}
     confirmed = []
@@ -771,6 +773,8 @@ def rank(audit, candidates, term):
 
         return sorted(options, key=tier)
 
+    if families and on_model is not None:
+        on_model()
     reviewed = evaluate(list(families.values())) if families else []
     return sorted(
         confirmed + reviewed,

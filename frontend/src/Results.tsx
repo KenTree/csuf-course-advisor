@@ -48,10 +48,16 @@ export function Results({
     [ids, setIds] = useState<number[]>([]);
   const [year, season] = plan.term.split("-");
   const semester = `${season === "spring" ? "Spring" : "Fall"} ${year}`;
+  const startOver = (
+    <button className="linkbtn" onClick={back}>
+      Start over
+    </button>
+  );
   if (plan.requirements_covered) {
     return (
-      <main className="panel">
+      <main className="panel choices">
         <h2>No additional course recommendations for {semester}</h2>
+        {startOver}
       </main>
     );
   }
@@ -198,9 +204,7 @@ export function Results({
             <i />
             {semester}
           </span>
-          <button className="linkbtn" onClick={back}>
-            Start over
-          </button>
+          {startOver}
         </div>
         <h2>Eligible course options</h2>
         {plan.warnings.map((w) => (
